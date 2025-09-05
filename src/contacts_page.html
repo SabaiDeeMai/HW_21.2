@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Контакты</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .container {
+            margin-top: 30px;
+            display: flex;
+            text-align: center;
+        }
+
+        main {
+            flex: 10;
+        }
+
+        aside {
+            flex: 2;
+            background-color: black;
+            color: white;
+            padding: 5px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            position: sticky;
+            top: 0;
+        }
+
+        .menu {
+            color: white;
+            display: flex;
+            align-items: center;
+            width: 90%;
+            margin: 5px;
+        }
+
+        .aside-content {
+            flex-grow: 1;
+            overflow-y: auto;
+        }
+
+        .user-menu {
+            padding: 10px;
+            border-top: 1px solid white;
+        }
+
+        .dropdown-menu {
+            background-color: gray;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <aside class="d-flex flex-column">
+        <!-- Контент боковой панели -->
+        <div style="display: flex; align-items: center; border-bottom: 1px solid white; margin-bottom: 30px;">
+            <div style="float: left; width: 20%;">
+                <img src="https://img.icons8.com/ios7/600/FFFFFF/bootstrap.png" width="36" height="36"/>
+            </div>
+            <div style="float: left; width: 5%;"></div>
+            <div style="float: left; width: 75%; text-align: left;"><h4>Меню</h4></div>
+        </div>
+
+        <div class="aside-content">
+            <a href="http://localhost:63342/Web/src/home_page.html" class="btn btn-secondary btn-lg menu" role="button">
+                <div><img src="https://img.icons8.com/?size=100&id=2797&format=png&color=FFFFFF" width="24" height="24">
+                </div>
+                <div style="width: 5%;"></div>
+                <div><h5>Главная</h5></div>
+            </a>
+            <a href="http://localhost:63342/Web/src/catalog.html" class="btn btn-secondary btn-lg menu" tabindex="-1"
+               role="button">
+                <div><img src="https://img.icons8.com/?size=100&id=rQJZ7xqWs8q5&format=png&color=FFFFFF" width="24"
+                          height="24"></div>
+                <div style="width: 5%;"></div>
+                <div><h5>Каталог</h5></div>
+            </a>
+            <a href="http://localhost:63342/Web/src/category_page.html" class="btn btn-secondary btn-lg menu"
+               tabindex="-1" role="button">
+                <div><img src="https://img.icons8.com/?size=100&id=kWIbHEcSiIrU&format=png&color=FFFFFF" width="24"
+                          height="24"></div>
+                <div style="width: 5%;"></div>
+                <div><h5>Категории</h5></div>
+            </a>
+            <a href="#" class="btn btn-secondary btn-lg disabled menu" tabindex="-1" role="button" aria-disabled="true">
+                <div><img src="https://img.icons8.com/?size=100&id=nwlqtXPDR4CB&format=png&color=FFFFFF" width="24"
+                          height="24"></div>
+                <div style="width: 5%;"></div>
+                <div><h5>Заказы</h5></div>
+            </a>
+            <a href="http://localhost:63342/Web/src/contacts_page.html" class="btn btn-primary btn-lg menu"
+               tabindex="-1" role="button">
+                <div><img src="https://img.icons8.com/?size=100&id=Kq0M1iiMVmnx&format=png&color=FFFFFF" width="24"
+                          height="24"></div>
+                <div style="width: 5%;"></div>
+                <div><h5>Контакты</h5></div>
+            </a>
+        </div>
+
+        <!-- Кнопка "Пользователь" -->
+        <div class="user-menu">
+            <div class="input-group dropup">
+                <a href="#" class="btn btn-outline-secondary dropdown-toggle menu" tabindex="-1" role="button"
+                   data-bs-toggle="dropdown" aria-expanded="false">
+                    <div><img src="https://img.icons8.com/?size=100&id=7847&format=png&color=FFFFFF" width="24"
+                              height="24"></div>
+                    <div style="width: 5%;"></div>
+                    <div><h5>Пользователь</h5></div>
+                </a>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">Профиль</a></li>
+                    <li><a class="dropdown-item" href="#">Выход</a></li>
+                </ul>
+            </div>
+        </div>
+    </aside>
+
+    <main>
+        <!-- Основной контент -->
+        <div class="row" style="margin-top: 40px;">
+            <div class="col">
+                <h1>Контакты</h1>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row" style="flex: 6; margin: 50; text-align: left;">
+                <div class="col-1"></div>
+                <div class="col-5" style="margin: 20;  border: 1px solid gray;">
+                    <form>
+                        <div class="mb-3">
+                            <label for="exampleInputPassword1" class="form-label">Имя</label>
+                            <input type="text" class="form-control" id="exampleInputPassword1">
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputEmail1" class="form-label">Почта</label>
+                            <div class="input-group mb-3">
+                                <span class="input-group-text" id="basic-addon1">@</span>
+                                <input type="email" class="form-control" id="exampleInputEmail1"
+                                       aria-describedby="emailHelp">
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="floatingTextarea2" class="form-label">Сообщение</label>
+                            <div class="form-floating">
+                                <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea2"
+                                          style="height: 100px"></textarea>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="margin: 10px;">Отправить</button>
+                    </form>
+                </div>
+                <div class="col-1"></div>
+                <div class="col-5" style="margin: 20;">
+                    <h4>Наши контакты:</h4>
+                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been
+                        the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley
+                        of type and scrambled it to make a type specimen book. It has survived not only five centuries,
+                        but also the leap into electronic typesetting, remaining essentially unchanged. It was
+                        popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages,
+                        and more recently with desktop publishing software like Aldus PageMaker including versions of
+                        Lorem Ipsum.</p>
+
+                </div>
+            </div>
+        </div>
+    </main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
